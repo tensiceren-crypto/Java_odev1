@@ -6,7 +6,14 @@ package gıthub;
 import java.util.Scanner;
 
 /**
- *
+*örnek 6.25 A ≠ 0 olmak üzere klavyeden katsayıları girilen ikinci dereceden denklemin köklerini hesaplayan program.
+***Açıklama:** Program önce klavyeden A, B ve C katsayılarını alır. Sonra D = B² - 4AC formülüyle diskriminantı (delta) hesaplar. Köklerin durumu delta değerine göre belirlenir:
+- D > 0 ise iki farklı gerçek kök vardır: x1 = (-B - √D) / (2A) ve x2 = (-B + √D) / (2A)
+- D = 0 ise iki kök birbirine eşittir: x1 = x2 = -B / (2A)
+- D < 0 ise gerçek kök yoktur, ekrana "Sanal kökler" yazdırılır.
+ *Aynı işlemi belirli sayıda tekrar etmem gerektiği
+  ve tekrar sayısı baştan belli olduğu için for
+kullandım. Tekrar sayısı belli olmasaydı while tercih ederdim.
  * @author Ceren
  */
 public class proje1 {
