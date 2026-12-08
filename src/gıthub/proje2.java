@@ -6,7 +6,15 @@ package gıthub;
 import java.util.Scanner;
 
 /**
- *
+ * Proje (Örnek 6.40)
+
+**Soru:** Klavyeden girilen b tamsayısına göre a - a² = b şartını sağlayan 0 < a < 100 tamsayısını bulan programı yazınız.
+
+**Açıklama:** Program b değerini klavyeden alır. a değerinin alabileceği aralık (1-99) belli olduğu için for döngüsüyle her a değeri tek tek denenir.
+Döngü içinde if ile a - a*a ifadesinin b'ye eşit olup olmadığı kontrol edilir. Eşitse a yazdırılır.
+Hiçbir değer şartı sağlamazsa "değer yok" mesajı verilir.
+
+Kullanılan yapılar: Scanner (veri alma), for (tekrar sayısı belli olduğu için), if (şart kontrolü), boolean (çözüm bulundu mu bilgisi).
  * @author Ceren
  */
 public class proje2 {
